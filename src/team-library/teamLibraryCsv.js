@@ -60,11 +60,9 @@ const aliasLookup = new Map(Object.entries(HEADER_ALIASES).flatMap(([field, alia
   aliases.map(alias => [normalizeHeader(alias), field])
 )))
 
-const heroLookup = new Map(OW_HERO_OPTIONS.flatMap(hero => [
-  [normalizeHeader(hero.id), hero.id],
-  [normalizeHeader(hero.zh), hero.id],
-  [normalizeHeader(hero.en), hero.id]
-]))
+const heroLookup = new Map(OW_HERO_OPTIONS.flatMap(hero =>
+  [hero.id, hero.zh, hero.en, ...(hero.aliases || [])].map(name => [normalizeHeader(name), hero.id])
+))
 
 const prepareCsvInput = input => {
   const text = String(input || '').replace(/^\uFEFF/, '').replace(/^\s*\r?\n/, '')

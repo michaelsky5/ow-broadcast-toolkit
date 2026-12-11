@@ -29,6 +29,7 @@ export const OW_HEROES = [
   { id: 'freja', zh: '芙蕾雅', en: 'Freja', role: 'damage', assetKey: 'freja' },
   { id: 'genji', zh: '源氏', en: 'Genji', role: 'damage', assetKey: 'genji' },
   { id: 'hanzo', zh: '半藏', en: 'Hanzo', role: 'damage', assetKey: 'hanzo' },
+  { id: 'hudson', zh: '哈德逊', en: 'Hudson', role: 'damage', assetKey: 'hudson', aliases: ['哈德森'] },
   { id: 'junkrat', zh: '狂鼠', en: 'Junkrat', role: 'damage', assetKey: 'junkrat' },
   { id: 'mei', zh: '美', en: 'Mei', role: 'damage', assetKey: 'mei' },
   { id: 'pharah', zh: '法老之鹰', en: 'Pharah', role: 'damage', assetKey: 'pharah' },
