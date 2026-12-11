@@ -1,4 +1,4 @@
-const releaseVersion = '0.2.3'
+const releaseVersion = '0.2.4'
 
 export const APP_COPY = {
   zh: {
@@ -300,13 +300,17 @@ export const APP_COPY = {
     obsHintTitle: 'OBS 输出',
     obsHintBody: '浏览器源按所选输出分辨率设置（1080P / 4K），勾选透明背景，地址使用 Overlay URL。',
     changelogTitle: '更新说明',
-    changelogBody: 'V0.2.3 支持赛事自定 5–12 人名单，默认 7 人。8 人录入、导入导出、对阵包和展示已接入，首发保持 5 人。',
+    changelogBody: 'V0.2.4 加入输出英雄哈德逊，禁用画面和队伍阵容使用 FryDeck 的头像和立绘。队伍 CSV 支持导入中英文英雄名。',
     updateNotesView: '查看更新',
-    updateNotesBrief: '赛事名单上限可调，支持 8 人全流程，调低上限保留已有选手。',
+    updateNotesBrief: '第 6 赛季输出英雄哈德逊已加入禁用和队伍阵容。',
     updateNotesFull: [
       `V${releaseVersion} 版本说明`,
       '',
       '这次更新',
+      '- 加入输出英雄哈德逊（Hudson），禁用画面和队伍阵容可显示其头像与立绘。',
+      '- 队伍 CSV 支持用哈德逊、Hudson 或哈德森导入该英雄。',
+      '',
+      'V0.2.3 赛事名单',
       '- 赛事设置新增名单人数上限，可设为 5–12 人，默认 7 人；首发仍独立选择 5 人。',
       '- 队伍素材库、CSV / JSON 导入导出和对阵包完整保留名单，支持第 8 人录入及传递。',
       '- 8 人名单横排显示，9–12 人使用双排；调低上限会提示超员并保留全部人员和已选名单。',
@@ -681,13 +685,17 @@ export const APP_COPY = {
     obsHintTitle: 'OBS Output',
     obsHintBody: 'Set the Browser Source to the selected output resolution (1080P / 4K), enable transparent background, and use the Overlay URL.',
     changelogTitle: 'Update Notes',
-    changelogBody: 'V0.2.3 adds event roster limits from 5 to 12, defaulting to 7. Eight-player entry, imports, exports, match packages, and output are supported; starters stay at five.',
+    changelogBody: 'V0.2.4 adds Damage hero Hudson with FryDeck portraits for hero bans and rosters. Team CSV imports recognize his Chinese and English names.',
     updateNotesView: 'View Updates',
-    updateNotesBrief: 'Configurable event roster limits, complete eight-player transfers, and no player deletion when lowering the limit.',
+    updateNotesBrief: 'Season 6 Damage hero Hudson is available for bans and rosters.',
     updateNotesFull: [
       `V${releaseVersion} Release Notes`,
       '',
       'This Update',
+      '- Added Damage hero Hudson, with FryDeck artwork for bans and roster output.',
+      '- Team CSV imports recognize Hudson, 哈德逊, and 哈德森.',
+      '',
+      'V0.2.3 Event Rosters',
       '- Event roster limits are configurable from 5 to 12, defaulting to 7. Starting lineups remain independent at five.',
       '- The team library, CSV / JSON imports and exports, and match packages retain every player, including the eighth member.',
       '- Eight players use one row; nine to twelve use two. Lowering the limit warns about oversized teams while retaining players and saved selections.',

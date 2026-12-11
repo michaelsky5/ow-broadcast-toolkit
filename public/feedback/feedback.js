@@ -1,4 +1,4 @@
-const releaseVersion = '0.2.3'
+const releaseVersion = '0.2.4'
 const copy = {
   zh: {
     language: '语言', title: '反馈中心',
